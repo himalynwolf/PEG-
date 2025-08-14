@@ -1,0 +1,188 @@
+/*
+PegTrack - A Liquor Shop Rate Tracking App
+Style & Feel: Desi-modern vibe with bold typography
+Colors: Deep Amber (#FFBF00), Jet Black (#343434), White (#FFFFFF)
+*/
+
+/* Google Font Import - Hind */
+@import url('https://fonts.googleapis.com/css2?family=Hind:wght@400;700&display=swap');
+
+/* CSS Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Color Variables */
+:root {
+    --primary-color: #FFBF00; /* Deep Amber */
+    --secondary-color: #343434; /* Jet Black */
+    --text-color-dark: #343434;
+    --text-color-light: #FFFFFF;
+    --bg-color-light: #FFFFFF;
+    --bg-color-dark: #343434;
+    --contrast-highlight: #FF5722; /* A fiery orange for contrast */
+}
+
+/* Basic Body Styles */
+body {
+    font-family: 'Hind', sans-serif;
+    background-color: var(--bg-color-light);
+    color: var(--text-color-dark);
+    line-height: 1.6;
+    font-size: 16px;
+}
+
+/* Basic Container */
+.container {
+    padding: 20px;
+    max-width: 600px; /* Max width for mobile-first view */
+    margin: 0 auto;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 700; /* Bold */
+    color: var(--secondary-color);
+    margin-bottom: 0.5rem;
+}
+
+p {
+    margin-bottom: 1rem;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    color: var(--text-color-dark);
+}
+
+.btn-primary:hover {
+    background-color: #e6ac00;
+}
+
+.btn-secondary {
+    background-color: var(--secondary-color);
+    color: var(--text-color-light);
+}
+
+.btn-secondary:hover {
+    background-color: #4a4a4a;
+}
+
+/* Cards */
+.card {
+    background-color: var(--bg-color-light);
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border: 1px solid #eee;
+}
+
+/* Header */
+.header {
+    background-color: var(--secondary-color);
+    color: var(--text-color-light);
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.header .logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+/* Forms */
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 700;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+/* Snack bar for alerts */
+.snackbar {
+    visibility: hidden;
+    min-width: 250px;
+    margin-left: -125px;
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    border-radius: 2px;
+    padding: 16px;
+    position: fixed;
+    z-index: 1;
+    left: 50%;
+    bottom: 30px;
+}
+
+.snackbar.show {
+    visibility: visible;
+    -webkit-animation: fadein 0.5s, fadeout 0.5s 2.5s;
+    animation: fadein 0.5s, fadeout 0.5s 2.5s;
+}
+
+@-webkit-keyframes fadein {
+    from {bottom: 0; opacity: 0;}
+    to {bottom: 30px; opacity: 1;}
+}
+
+@keyframes fadein {
+    from {bottom: 0; opacity: 0;}
+    to {bottom: 30px; opacity: 1;}
+}
+
+@-webkit-keyframes fadeout {
+    from {bottom: 30px; opacity: 1;}
+    to {bottom: 0; opacity: 0;}
+}
+
+@keyframes fadeout {
+    from {bottom: 30px; opacity: 1;}
+    to {bottom: 0; opacity: 0;}
+}
+
+/* Icon placeholders */
+.icon {
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    /* background-color: #ccc;  For visualization */
+    margin-right: 8px;
+    vertical-align: middle;
+}
+.icon-bottle { /* background-image: url('../images/bottle.svg'); */ }
+.icon-token { /* background-image: url('../images/token.svg'); */ }
+.icon-price { /* background-image: url('../images/price.svg'); */ }
+.icon-pin { /* background-image: url('../images/pin.svg'); */ }

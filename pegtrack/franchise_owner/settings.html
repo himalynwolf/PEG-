@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings - PegTrack</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body style="background-color: #f4f4f4;">
+
+    <header class="header">
+        <a href="index.html" style="color: white; text-decoration: none;">&larr; All Shops</a>
+        <div class="logo">PegTrack</div>
+    </header>
+
+    <div class="container">
+        <h2>Settings</h2>
+        <p>Manage your preferences and staff access roles.</p>
+
+        <!-- Auto Email Summary -->
+        <div class="card">
+            <h4>Email Notifications</h4>
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 15px;">
+                <label for="email-toggle">Receive Daily Email Summary</label>
+                <!-- Simple checkbox as a toggle switch -->
+                <input type="checkbox" id="email-toggle" checked>
+            </div>
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 15px;">
+                <label for="email-toggle-weekly">Receive Weekly Email Summary</label>
+                <input type="checkbox" id="email-toggle-weekly">
+            </div>
+        </div>
+
+        <!-- Staff Access Roles -->
+        <div class="card">
+            <h4>Staff Access Roles</h4>
+            <p>Invite and manage staff members for your franchise.</p>
+
+            <table style="width: 100%; margin-top: 15px; border-collapse: collapse;">
+                <thead>
+                    <tr>
+                        <th style="padding: 10px; text-align: left; border-bottom: 1px solid #eee;">Name</th>
+                        <th style="padding: 10px; text-align: left; border-bottom: 1px solid #eee;">Role</th>
+                        <th style="padding: 10px; text-align: left; border-bottom: 1px solid #eee;">Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="padding: 10px; border-bottom: 1px solid #eee;">Vikram Singh</td>
+                        <td style="padding: 10px; border-bottom: 1px solid #eee;">Manager</td>
+                        <td style="padding: 10px; border-bottom: 1px solid #eee;"><a href="#" style="color: red;">Remove</a></td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 10px; border-bottom: 1px solid #eee;">Sunita Gupta</td>
+                        <td style="padding: 10px; border-bottom: 1px solid #eee;">Accountant</td>
+                        <td style="padding: 10px; border-bottom: 1px solid #eee;"><a href="#" style="color: red;">Remove</a></td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <button class="btn btn-primary" style="width: 100%; margin-top: 20px;">Invite New Staff</button>
+        </div>
+    </div>
+
+    <!-- Bottom Navigation -->
+    <div style="position: fixed; bottom: 0; width: 100%; background-color: var(--bg-color-dark); display: flex; justify-content: space-around; padding: 10px 0;">
+        <a href="index.html" style="color: white; text-decoration: none; text-align: center;">All Shops</a>
+        <a href="reports.html" style="color: white; text-decoration: none; text-align: center;">Bulk Reports</a>
+        <a href="#" style="color: var(--primary-color); text-decoration: none; text-align: center;">Settings</a>
+    </div>
+
+</body>
+</html>

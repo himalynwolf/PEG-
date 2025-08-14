@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Token - PegTrack</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="shop.html" style="color: white; text-decoration: none;">&larr; Back</a>
+        <div class="logo">PegTrack</div>
+    </header>
+
+    <div class="container" style="text-align: center;">
+        <div class="card">
+            <h2>Your Token is Confirmed!</h2>
+            <p>Show this QR code or Pickup ID at the shop.</p>
+
+            <!-- QR Code Placeholder -->
+            <div style="width: 200px; height: 200px; border: 2px solid var(--secondary-color); margin: 20px auto; display: flex; align-items: center; justify-content: center; font-weight: bold;">
+                [QR CODE]
+            </div>
+
+            <h3>Pickup ID: <span style="color: var(--primary-color);">PEG12345</span></h3>
+
+            <hr style="margin: 20px 0;">
+
+            <h4>Booking Details:</h4>
+            <p><strong>Shop:</strong> Modern Liquor Store</p>
+            <p><strong>Item:</strong> Royal Stag Whisky (750ml)</p>
+            <p><strong>Price:</strong> ₹780</p>
+
+            <button class="btn btn-secondary" style="width: 100%; margin-top: 20px;">Cancel Token</button>
+        </div>
+    </div>
+
+    <!-- Snackbar for confirmation -->
+    <div id="snackbar" class="snackbar">Token cancelled successfully.</div>
+    <script>
+        // Simple script for snackbar demo
+        document.querySelector('.btn-secondary').addEventListener('click', () => {
+            var snackbar = document.getElementById("snackbar");
+            snackbar.className = "snackbar show";
+            setTimeout(function(){ snackbar.className = snackbar.className.replace("show", ""); }, 3000);
+        });
+    </script>
+
+</body>
+</html>

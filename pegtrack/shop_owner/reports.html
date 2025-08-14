@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Download Reports - PegTrack</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body style="background-color: #f4f4f4;">
+
+    <header class="header">
+        <a href="index.html" style="color: white; text-decoration: none;">&larr; Dashboard</a>
+        <div class="logo">PegTrack</div>
+    </header>
+
+    <div class="container">
+        <h2>Download Reports</h2>
+        <p>Generate and download daily or weekly reports for your shop.</p>
+
+        <div class="card">
+            <form>
+                <div class="form-group">
+                    <label for="report-type">Select Report Type</label>
+                    <select id="report-type">
+                        <option>Sales Report</option>
+                        <option>Stock Report</option>
+                        <option>Customer Footfall Report</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="date-range">Select Date Range</label>
+                    <input type="date" id="date-range-start">
+                    <p style="text-align: center; margin: 5px 0;">to</p>
+                    <input type="date" id="date-range-end">
+                </div>
+
+                <div style="display: flex; justify-content: space-between; margin-top: 20px;">
+                    <button type="submit" class="btn btn-primary" style="width: 48%;">Download PDF</button>
+                    <button type="submit" class="btn btn-secondary" style="width: 48%;">Download Excel</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>

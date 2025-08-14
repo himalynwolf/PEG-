@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Peg Report - PegTrack</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">PegTrack</div>
+    </header>
+
+    <div class="container">
+        <h2>My Peg Report</h2>
+
+        <div class="form-group">
+            <label for="date-filter">Filter by Date:</label>
+            <select id="date-filter">
+                <option>Last 7 days</option>
+                <option>Last 30 days</option>
+                <option>Last 6 months</option>
+                <option>All time</option>
+            </select>
+        </div>
+
+        <h3>Past Purchases</h3>
+
+        <!-- Purchase Card 1 -->
+        <div class="card">
+            <h4>Royal Stag Whisky (750ml)</h4>
+            <p><strong>Shop:</strong> Modern Liquor Store</p>
+            <p><strong>Date:</strong> 12 Aug 2025</p>
+            <p><strong>Price:</strong> ₹780</p>
+        </div>
+
+        <!-- Purchase Card 2 -->
+        <div class="card">
+            <h4>Kingfisher Beer (650ml)</h4>
+            <p><strong>Shop:</strong> Desi Theka</p>
+            <p><strong>Date:</strong> 05 Aug 2025</p>
+            <p><strong>Price:</strong> ₹155</p>
+        </div>
+
+        <h3 style="margin-top: 30px;">Bookmarked Shops</h3>
+
+        <!-- Bookmark Card -->
+        <div class="card">
+            <h4>The Wine Shop</h4>
+            <p>Your favorite place for wines.</p>
+            <a href="shop.html" class="btn btn-secondary" style="width: 100%; margin-top: 10px;">View Shop</a>
+        </div>
+    </div>
+
+    <!-- Bottom Navigation -->
+    <div style="position: fixed; bottom: 0; width: 100%; background-color: var(--bg-color-dark); display: flex; justify-content: space-around; padding: 10px 0;">
+        <a href="index.html" style="color: white; text-decoration: none; text-align: center;">Home</a>
+        <a href="#" style="color: var(--primary-color); text-decoration: none; text-align: center;">My Peg Report</a>
+        <a href="#" style="color: white; text-decoration: none; text-align: center;">Profile</a>
+    </div>
+
+</body>
+</html>
